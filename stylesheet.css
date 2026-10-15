@@ -189,6 +189,10 @@ h3 {
 	letter-spacing: -0.02em;
 }
 
+#academic-service h3 {
+	font-size: 1.2rem;
+}
+
 p {
 	color: var(--muted);
 }
